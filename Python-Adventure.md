@@ -20,4 +20,4 @@
                                                                                                    
 ```
 ### The first game in TetraForce's lineup of text games.
-The game will soon receive a port to Java, although it may be incomplete.
+If you are coming here to fix a loading error, then visit the Loading Error page.
