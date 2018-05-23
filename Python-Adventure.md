@@ -20,4 +20,5 @@
                                                                                                    
 ```
 ### The first game in TetraForce's lineup of text games.
-If you are coming here to fix a loading error, then visit the Loading Error page.
+If you are coming here to fix a loading error, then visit the Loading Error page.  
+If you have found a bug or issue, then please report it in the issue tab of Github.
