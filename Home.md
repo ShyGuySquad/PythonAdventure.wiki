@@ -1,1 +1,1 @@
-Welcome to the Text-Games wiki!
+Welcome to the Python Adventure wiki!
