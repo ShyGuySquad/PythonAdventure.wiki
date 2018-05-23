@@ -1,1 +1,0 @@
-We are currently only developing one game: Python Adventure
